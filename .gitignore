@@ -17,3 +17,13 @@ __pycache__/
 /update_home.py
 /update_resources.py
 /update_status.py
+
+# Large source-generation workspace is retained in local backup; selected PNGs ship in site archive.
+/assets/generated-slides-v2/
+# Local-only generation helpers and checks rely on the retained source-generation workspace.
+/make_generated_preview.py
+/publish_generated_slides.py
+/prepare_release.py
+/tests/generated-player.cjs
+/tests/render-generated.cjs
+/tests/render-published.cjs

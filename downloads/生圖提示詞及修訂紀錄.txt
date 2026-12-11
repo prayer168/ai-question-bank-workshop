@@ -1,0 +1,128 @@
+# 逐頁生圖提示詞紀錄
+
+共同規格：16:9 教師研習簡報；米白、深藍、青綠與琥珀色；保留原文與頁序；不捏造平台畫面、數據或標誌。生圖工具：內建 image_gen。
+
+P01 正式封面
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：正式封面；核定文字：AI Agent 智慧備課；Kahoot! × Wayground；謙懿科技；陳賢宗；2026/12/26；構圖：正式封面，雙平台文字標識。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P02 今天帶走什麼
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：今天帶走什麼；核定文字：一份母題庫、兩個平台、三層驗證；構圖：三個成果卡。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P03 120分鐘路線
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：120分鐘路線；核定文字：35分鐘講解示範＋25分鐘實作；5分鐘休息；15分鐘示範＋20分鐘實作＋10分鐘輔導＋10分鐘交流；構圖：時間軸。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P04 從聊天到任務流程
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：從聊天到任務流程；核定文字：單次生成與具備目標、步驟、檢查、修正的代理工作流程；構圖：左右流程比較。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P05 教師仍是決策者
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：教師仍是決策者；核定文字：AI負責草稿與檢查；教師確認學習目標、正確性與發布；構圖：人機責任圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P06 命題從學習目標開始
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：命題從學習目標開始；核定文字：先定學習目標，再定題型、難度與認知層次；構圖：目標到證據漏斗。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P07 單選題品質
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：單選題品質；核定文字：題幹明確、答案唯一、誘答合理、選項平行；構圖：好壞題對照。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P08 跨領域命題藍圖
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：跨領域命題藍圖；核定文字：5題：2理解、2應用、1分析；依教材調整；構圖：五格藍圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P09 Kahoot! 匯入規範
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：Kahoot! 匯入規範；核定文字：官方範本、題幹、選項、時間與答案欄；依當日版本核對；構圖：欄位映射圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P10 母題庫資料結構
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：母題庫資料結構；核定文字：題號、來源、目標、題幹、選項、正解、解析、狀態；構圖：資料卡。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P11 示範教材
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：示範教材；核定文字：使用原創短文：校園節水；關閉水龍頭、回報漏水、適量取水；構圖：短文卡。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P12 設定 Agent 任務
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：設定 Agent 任務；核定文字：指定對象、目標、題數、題型、來源、輸出格式；構圖：提示詞構造圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P13 分析教材與藍圖
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：分析教材與藍圖；核定文字：先摘錄證據，再規劃題目；缺資料標未知；構圖：證據與目標連線。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P14 生成五道題目
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：生成五道題目；核定文字：輸出結構化母題庫；每題附來源和解析；構圖：題庫表格局部。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P15 初步審題
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：初步審題；核定文字：讀題、遮住答案獨立作答、比對來源；構圖：三步檢查。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P16 轉換 Kahoot!
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：轉換 Kahoot!；核定文字：以已核對範本轉換欄位；保留母題庫；構圖：母題庫到平台圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P17 匯入與預覽
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：匯入與預覽；核定文字：登入、選擇匯入、檢查報錯、預覽、儲存草稿；構圖：操作步驟圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P18 實作一任務卡
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：實作一任務卡；核定文字：選教材→設定→生成5題→初檢→匯入草稿；構圖：25分鐘倒數與清單。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P19 實作一故障排除
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：實作一故障排除；核定文字：登入失敗、AI無法輸出、格式不符：改用範例、人工填寫；構圖：故障決策樹。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P20 中場休息
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：中場休息；核定文字：休息5分鐘，保留母題庫與草稿；構圖：休息倒數。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P21 Wayground 與母題庫
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：Wayground 與母題庫；核定文字：不重新出題；從共用母題庫轉換；構圖：雙平台分流。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P22 Wayground 匯入規範
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：Wayground 匯入規範；核定文字：使用官方試算表範本；核對題型、選項、正解與可用欄位；構圖：欄位映射。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P23 兩平台差異
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：兩平台差異；核定文字：母題庫統一；匯入欄位依官方範本；解析保留於原檔；構圖：對照表。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P24 三層品質驗證
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：三層品質驗證；核定文字：格式、內容、教學；教師最後審核；構圖：三層金字塔。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P25 找錯示範
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：找錯示範；核定文字：錯誤答案、多重正解、超出來源、重複題；構圖：錯誤卡。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P26 獨立解題與修正
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：獨立解題與修正；核定文字：先不看標答；比對來源；記錄修正理由；構圖：前後對照。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P27 實作二任務卡
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：實作二任務卡；核定文字：取母題庫→獨立驗證→修正→轉換→Wayground預覽；構圖：20分鐘清單。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P28 驗證報告怎麼讀
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：驗證報告怎麼讀；核定文字：PASS / REVIEW / FAIL；依據、問題、修正、複核；構圖：報告表。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P29 教師最終核可
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：教師最終核可；核定文字：逐題確認來源、正解及適齡性；未核可不發布；構圖：教師核可閘門。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P30 Wayground 預覽與修正
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：Wayground 預覽與修正；核定文字：匯入後逐題比對母題庫，注意選項、答案與時間；構圖：平台預覽核對。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P31 操作輔導
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：操作輔導；核定文字：優先解決登入、轉檔、答案對應與匯入；構圖：問題分流。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P32 成果分享
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：成果分享；核定文字：展示一題修正前後、說明來源證據；構圖：分享卡。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P33 品質檢核與信效度
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：品質檢核與信效度；核定文字：AI審題不能替代實際作答後的難度、鑑別度及信效度分析；構圖：兩階段證據圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P34 個人備課流程
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：個人備課流程；核定文字：保存母題庫、提示詞、驗證紀錄與版本；構圖：循環圖。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P35 資源與Q&A
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：資源與Q&A；核定文字：提示詞、空白表、教師手冊與官方來源；構圖：資源索引。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+P36 結語
+16:9 教師研習簡報，繁體中文，深靛藍與青綠，留白充足；主題：結語；核定文字：讓 AI 負責效率，讓規範確保品質，讓教師掌握最終專業決策權；構圖：簡潔收束。禁止捏造平台截圖、數據與標誌。文字清楚、無其他文案。
+
+修正版 P01：以臺灣黑熊吉祥物替代人物，保留正式標題、主辦、講師與日期時間。
+修正版 P07：用抽象線條及勾叉對比，不生成額外示例題。
+修正版 P16：母題庫文件轉換至已核對範本文件，不生成電腦畫面。
+修正版 P21：共用母題庫分流至 Kahoot! 與 Wayground 文件，不生成平台介面。
+
+實際 P02–P36 生成共用英文提示模板（頁碼、標題、視覺構圖、內文依上述逐頁資料代入）：
+Use case: productivity-visual. Create ONE landscape 16:9 finished teacher-workshop slide, {id}. Visual language: warm ivory paper, deep navy, teal and small amber accents, polished editorial educational infographic, unified Black Bear Teacher workshop series. Topic: {title}. Visual layout: {visual}. Exact approved Traditional Chinese text only, render clearly: title「{title}」and main text「{screen_text}」. Diagram should communicate the stated educational idea; do not invent facts, platform screenshots, logos, extraneous text or numbers. Preserve generous margins; no photoreal portrait of the instructor.
+
+P01 選用版本實際提示詞：
+Use case: productivity-visual. Create ONE finished 16:9 title slide for a Taiwan teacher workshop, Black Bear Teacher series. Style: warm ivory paper, deep navy and teal with restrained amber accents, polished editorial educational infographic. A charming Taiwan black bear mascot with white V-shaped chest marking at a teacher's desk alongside question cards and a laptop; NO humans or portraits. Clear hierarchy, generous margins. Render the following exact text only, exactly in Traditional Chinese: 「AI Agent 智慧備課」 「Kahoot! × Wayground」 「謙懿科技」 「陳賢宗（黑熊老師）」 「2026/12/26 10:00–12:00」. Do not fabricate platform screenshots, data, branding, logos or extra text.
+
+P07／P16／P21 修正版共用提示模板：
+Use case: productivity-visual. Create ONE finished landscape 16:9 teacher-workshop slide {id}. Style: warm ivory, deep navy, teal with amber accents, editorial illustrated Black Bear Teacher workshop series. Title text exactly 「{title}」, primary sentence exactly 「{screen_text}」. Visual: {visual revision}. All visible typography must be Traditional Chinese, correct and legible. No other text except labels explicitly specified, no extra questions, no invented data.
+P07 visual revision: a conceptual side-by-side comparison of an ambiguous question card and a clear question card using abstract lines and check/cross symbols; do not include any actual sample question, place name, answer text or invented examples.
+P16 visual revision: a flow from master question bank document to a verified template document, with a right arrow. No computer screens, interface screenshots, logos, or trademark styling; use the platform name only in the title.
+P21 visual revision: a shared question bank document branches via arrows into two abstract output document stacks, labelled exactly Kahoot! and Wayground; no screens, interface screenshots, logos, or realistic app UI.

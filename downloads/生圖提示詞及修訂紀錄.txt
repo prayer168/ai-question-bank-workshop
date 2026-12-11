@@ -126,3 +126,5 @@ Use case: productivity-visual. Create ONE finished landscape 16:9 teacher-worksh
 P07 visual revision: a conceptual side-by-side comparison of an ambiguous question card and a clear question card using abstract lines and check/cross symbols; do not include any actual sample question, place name, answer text or invented examples.
 P16 visual revision: a flow from master question bank document to a verified template document, with a right arrow. No computer screens, interface screenshots, logos, or trademark styling; use the platform name only in the title.
 P21 visual revision: a shared question bank document branches via arrows into two abstract output document stacks, labelled exactly Kahoot! and Wayground; no screens, interface screenshots, logos, or realistic app UI.
+
+2026-12-12：P09 以 image_gen 將易誤認為 Kahoot! 實際介面的筆電畫面改為中性文件與欄位映射圖；P18 以 image_gen 將「25分鐘倒數」改為「25分鐘實作」。兩頁均保留原始圖於工作目錄，修訂稿已目視檢查；教師最終審核 HOLD。

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Q01",
+    "question": "搓肥皂時應怎麼做？",
+    "options": [
+      "關閉水龍頭",
+      "一直開水",
+      "離開洗手台",
+      "加大水量"
+    ],
+    "correct_index": 1,
+    "source": "教材.txt",
+    "evidence": "洗手搓肥皂時先關閉水龍頭",
+    "explanation": "根據教材：洗手搓肥皂時先關閉水龍頭。",
+    "objective": "能依教材辨識及應用節水行為",
+    "cognitive_level": "理解",
+    "time_seconds": 30,
+    "status": "DRAFT"
+  },
+  {
+    "id": "Q02",
+    "question": "發現水龍頭漏水，應如何處理？",
+    "options": [
+      "不理會",
+      "通知老師或總務處",
+      "把水開大",
+      "自行拆除水龍頭"
+    ],
+    "correct_index": 2,
+    "source": "教材.txt",
+    "evidence": "發現水龍頭漏水，應通知老師或總務處處理",
+    "explanation": "根據教材：發現水龍頭漏水，應通知老師或總務處處理。",
+    "objective": "能依教材辨識及應用節水行為",
+    "cognitive_level": "理解",
+    "time_seconds": 30,
+    "status": "DRAFT"
+  },
+  {
+    "id": "Q03",
+    "question": "小明只想喝半杯水，依教材最適合怎麼做？",
+    "options": [
+      "裝滿再倒掉",
+      "不喝水",
+      "先取半杯",
+      "一直放水"
+    ],
+    "correct_index": 3,
+    "source": "教材.txt",
+    "evidence": "飲水時依需要取水",
+    "explanation": "根據教材：飲水時依需要取水。",
+    "objective": "能依教材辨識及應用節水行為",
+    "cognitive_level": "應用",
+    "time_seconds": 30,
+    "status": "DRAFT"
+  },
+  {
+    "id": "Q04",
+    "question": "小華正在搓肥皂且水龍頭開著，哪個做法符合教材？",
+    "options": [
+      "加大水流",
+      "不必改變",
+      "離開洗手台",
+      "先關水再於沖洗時打開"
+    ],
+    "correct_index": 4,
+    "source": "教材.txt",
+    "evidence": "洗手搓肥皂時先關閉水龍頭，沖洗時再打開",
+    "explanation": "根據教材：洗手搓肥皂時先關閉水龍頭，沖洗時再打開。",
+    "objective": "能依教材辨識及應用節水行為",
+    "cognitive_level": "應用",
+    "time_seconds": 30,
+    "status": "DRAFT"
+  },
+  {
+    "id": "Q05",
+    "question": "下列哪組行為都符合節水短文？",
+    "options": [
+      "搓肥皂先關水、漏水通知老師",
+      "漏水不理、適量取水",
+      "飲水裝滿再倒掉、搓肥皂關水",
+      "漏水自行拆除、一直放水"
+    ],
+    "correct_index": 1,
+    "source": "教材.txt",
+    "evidence": "洗手搓肥皂時先關閉水龍頭；發現水龍頭漏水，應通知老師或總務處處理",
+    "explanation": "根據教材：洗手搓肥皂時先關閉水龍頭；發現水龍頭漏水，應通知老師或總務處處理。",
+    "objective": "能依教材辨識及應用節水行為",
+    "cognitive_level": "分析",
+    "time_seconds": 30,
+    "status": "DRAFT"
+  }
+]

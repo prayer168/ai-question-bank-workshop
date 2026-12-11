@@ -1,0 +1,1 @@
+正式執行 BlackBear AI Question Bank Workshop V1.0 Stage B（網站式簡報實作）。先解壓並執行 python verify.py，依 AGENTS.md 與 docs/IMPLEMENTATION.md、docs/ACCEPTANCE.md 實作；查閱實際錦湖國小 repo、授權與版型，不覆寫原站。依 content/slides.json 完成36頁共同頁序、生圖或明確標記替代版、網站播放器、命題與驗證實驗室、兩平台操作、學習單、提示詞及下載中心。先確認官方範本與帳號再驗收匯入；未驗證保持 HOLD。生成可檢查的本地網站、PDF/HTML/PNG與教師資源；執行測試並保存證據。不得虛構測試、平台匯入或部署成果。未經核可不得部署正式站。

@@ -1,0 +1,5 @@
+{
+  "customCount": true,
+  "invalid": "請填入 1 到 100 的整數題數。",
+  "noSingleRule": true
+}

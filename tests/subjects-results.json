@@ -1,0 +1,16 @@
+{
+  "cards": 6,
+  "questionCounts": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "overflow": false,
+  "selected": "數學",
+  "materialPresent": true,
+  "promptContainsSelection": true,
+  "errors": []
+}

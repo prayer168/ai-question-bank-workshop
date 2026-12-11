@@ -1,0 +1,56 @@
+[
+  {
+    "name": "國語：閱讀與推論",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  },
+  {
+    "name": "英語：情境閱讀",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  },
+  {
+    "name": "數學：百分率",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  },
+  {
+    "name": "自然：光與影",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  },
+  {
+    "name": "社會：地圖與方向",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  },
+  {
+    "name": "健康：生活規劃",
+    "count": 5,
+    "unique": 5,
+    "answersValid": true,
+    "evidencePresent": true,
+    "validationPass": true,
+    "errors": []
+  }
+]

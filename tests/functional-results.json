@@ -1,0 +1,12 @@
+{
+  "malformed": "JSON 格式錯誤：Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+  "empty": "題庫必須是非空陣列",
+  "duplicate": "需修正／複核：第 2 題 ID 空白或重複；第 2 題題幹重複，需人工比對\n\nQ01 搓肥皂時應怎麼做？\nQ01 搓肥皂時應怎麼做？",
+  "badIndex": "需修正／複核：第 1 題正解索引越界\n\nQ01 搓肥皂時應怎麼做？\n\n規則提示（非 AI 或事實判定）：Q01：證據文字包含其他選項，請核對標答",
+  "htmlExecuted": 0,
+  "approved": "狀態：APPROVED（教師本機核可）；任何修改將重置",
+  "afterEdit": "狀態：REVIEW；修改後需重新核可",
+  "fullscreen": true,
+  "jump": "P36 / 36",
+  "home": "P36 / 36"
+}

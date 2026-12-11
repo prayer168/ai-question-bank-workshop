@@ -1,0 +1,47 @@
+{
+  "copies": [
+    {
+      "id": 1,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 2,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 3,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 4,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 5,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 6,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 7,
+      "nonempty": true,
+      "hasHeading": false
+    },
+    {
+      "id": 8,
+      "nonempty": true,
+      "hasHeading": false
+    }
+  ],
+  "restored": "備份往返測試",
+  "home": "P01 / 36",
+  "end": "P36 / 36"
+}

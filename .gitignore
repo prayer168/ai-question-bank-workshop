@@ -1,0 +1,19 @@
+# Local and machine-specific files
+node_modules/
+__pycache__/
+*.pyc
+/Kahoot! × Wayground 教學評量實作工作坊課程簡介與課程規劃.pdf
+/tests/workbook.json
+/tests/formula.xlsx
+/tests/worksheet-print.pdf
+/tests/kahoot-draft.xlsx
+/tests/wayground-draft.xlsx
+# One-time editing helpers; canonical generators are retained.
+/fix_prompt.py
+/improve_quiz.py
+/link_manual.py
+/link_qa.py
+/link_template.py
+/update_home.py
+/update_resources.py
+/update_status.py

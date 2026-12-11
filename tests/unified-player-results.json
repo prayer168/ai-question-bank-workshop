@@ -1,0 +1,58 @@
+[
+  {
+    "width": 320,
+    "initialHidden": true,
+    "img": {
+      "loaded": true,
+      "src": "slide-images/P01.png"
+    },
+    "overflow": false,
+    "thumbnails": 36,
+    "thumbOk": true,
+    "last": "slide-images/P36.png",
+    "transcript": "P36 結語：讓 AI 負責效率，讓規範確保品質，讓教師掌握最終專業決策權",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "initialHidden": true,
+    "img": {
+      "loaded": true,
+      "src": "slide-images/P01.png"
+    },
+    "overflow": false,
+    "thumbnails": 36,
+    "thumbOk": true,
+    "last": "slide-images/P36.png",
+    "transcript": "P36 結語：讓 AI 負責效率，讓規範確保品質，讓教師掌握最終專業決策權",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "initialHidden": true,
+    "img": {
+      "loaded": true,
+      "src": "slide-images/P01.png"
+    },
+    "overflow": false,
+    "thumbnails": 36,
+    "thumbOk": true,
+    "last": "slide-images/P36.png",
+    "transcript": "P36 結語：讓 AI 負責效率，讓規範確保品質，讓教師掌握最終專業決策權",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "initialHidden": true,
+    "img": {
+      "loaded": true,
+      "src": "slide-images/P01.png"
+    },
+    "overflow": false,
+    "thumbnails": 36,
+    "thumbOk": true,
+    "last": "slide-images/P36.png",
+    "transcript": "P36 結語：讓 AI 負責效率，讓規範確保品質，讓教師掌握最終專業決策權",
+    "errors": []
+  }
+]

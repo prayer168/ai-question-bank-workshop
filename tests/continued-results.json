@@ -1,0 +1,77 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。教師仍需查核核可"
+    },
+    {
+      "id": 2,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。單選需唯一正解"
+    },
+    {
+      "id": 3,
+      "found": true,
+      "feedback": "答對了。 正確答案：標未知。不得補造"
+    },
+    {
+      "id": 4,
+      "found": true,
+      "feedback": "答對了。 正確答案：可以。保留來源及解析"
+    },
+    {
+      "id": 5,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。格式與內容獨立"
+    },
+    {
+      "id": 6,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。先獨立解題"
+    },
+    {
+      "id": 7,
+      "found": true,
+      "feedback": "答對了。 正確答案：核對當日官方範本。介面與規格會變"
+    },
+    {
+      "id": 8,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。須重新核可"
+    },
+    {
+      "id": 9,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。避免不必要的個資"
+    },
+    {
+      "id": 10,
+      "found": true,
+      "feedback": "答對了。 正確答案：是。避免無意重複"
+    },
+    {
+      "id": 11,
+      "found": true,
+      "feedback": "答對了。 正確答案：否。仍需實際作答資料等證據"
+    },
+    {
+      "id": 12,
+      "found": true,
+      "feedback": "答對了。 正確答案：逐題預覽比對。核對正答及選項"
+    }
+  ],
+  "unchanged": "原資料不得被覆寫",
+  "thumbCount": 36,
+  "thumbPage": "P13 / 36",
+  "next": "P14 / 36",
+  "prev": "P13 / 36",
+  "playing": "停止播放",
+  "stopped": "自動播放",
+  "full": true,
+  "exited": true,
+  "errorHints": "需修正／複核：第 4 題題幹重複，需人工比對；第 5 題正解索引越界\n\nQ01 搓肥皂時應怎麼做？\nQ02 發現水龍頭漏水，應如何處理？\nQ03 小明只想喝半杯水，依教材最適合怎麼做？\nQ04 搓肥皂時應怎麼做？\nQ05 下列哪組行為都符合節水短文？\n\n規則提示（非 AI 或事實判定）：Q01：證據文字包含其他選項，請核對標答；Q02：選項文字有包含關係，可能不唯一；Q03：證據未完整出現在範例教材，請人工核對",
+  "diff": "Q01 / correct_index\n修正前：2\n修正後：1",
+  "errors": [],
+  "external": []
+}

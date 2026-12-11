@@ -1,0 +1,2 @@
+# Preserve handoff file bytes so SHA256 checks remain valid across platforms.
+* -text

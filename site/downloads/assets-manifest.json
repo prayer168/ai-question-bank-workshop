@@ -1,0 +1,727 @@
+{
+  "created": "2026-12-11",
+  "description": "本機網站及下載資源清單；不代表驗收通過。",
+  "files": [
+    {
+      "path": "app.js",
+      "sha256": "54443806ded216b6cfa6564ddc034d8312d27da09c6d7e20a1ef8bcd3ee9f3ef",
+      "bytes": 6852,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "data.js",
+      "sha256": "342e89672222dd93c344097fb38f43f1f51ea7f2cd06bfe9a001cc364782ccba",
+      "bytes": 22874,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/kahoot-official-2026-12-11.xlsx",
+      "sha256": "b10e085cc559f61ef9fba33545983d3633f24cdf5874abcea87f37717eb70240",
+      "bytes": 27247,
+      "source": "https://support.kahoot.com/hc/en-us/article_attachments/33421393022365",
+      "rights": "Kahoot! 官方範本，依原網站條款使用"
+    },
+    {
+      "path": "downloads/QA_STAGE_B.md",
+      "sha256": "6b852b009542f5cd4ffcab314fc8208d00f77cba8dd9c18748a1200905d59976",
+      "bytes": 4194,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/SheetJS-LICENSE.txt",
+      "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64",
+      "bytes": 11355,
+      "source": "SheetJS Community Edition 0.18.5",
+      "rights": "Apache-2.0，詳見 downloads/SheetJS-LICENSE.txt"
+    },
+    {
+      "path": "downloads/slides-36.png.zip",
+      "sha256": "eee57d573aef82df991c044c8faa9e478b57bc049e96fdce6b56871ba21ce06d",
+      "bytes": 1846983,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/wayground-in-app-2026-12-11.xlsx",
+      "sha256": "b039172016e77477ae896a69f0edc4a286499ff1b79871d20a04a17babc3fcd7",
+      "bytes": 20689,
+      "source": "https://docs.google.com/spreadsheets/d/1JFy6gSDmlE0ihMxiu2GdHYrw9PMzV7TkBPLxftBH9eY/edit",
+      "rights": "Wayground 官方範本，依原網站條款使用"
+    },
+    {
+      "path": "downloads/wayground-official-2026-12-11.xlsx",
+      "sha256": "785d2c3a06d953137f5e6956e5ceb67fb123e26e9427e46170412a47618ce530",
+      "bytes": 20373,
+      "source": "https://docs.google.com/spreadsheets/d/1LKiUEiA8ntcrLQZLyvhruOZENSt1GkbsrymrsxAJj5s/edit",
+      "rights": "Wayground 官方範本，依原網站條款使用"
+    },
+    {
+      "path": "downloads/workshop-36.pdf",
+      "sha256": "c994e1c5d447c894b39a7df315367a6226670e1cb4738a5e52c9f70907ff67d7",
+      "bytes": 306664,
+      "source": "content/slides.json；Chromium 產生；嵌入 Microsoft JhengHei 字型",
+      "rights": "教材使用條件與嵌入字型授權待確認"
+    },
+    {
+      "path": "downloads/六學科原創教材與題庫.md",
+      "sha256": "46f58c8da21ffb37e618fce5dcead28d88102185d33ff580988a2219d9f6f2f9",
+      "bytes": 5163,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/六領域題庫範例.json",
+      "sha256": "3b08ae688b577043eeed12e7c1b4e293eb2e0daaf8c90bfda6537c658812e05c",
+      "bytes": 29226,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/官方範本來源與版本.md",
+      "sha256": "3748b7515b53773df7d8400acb6d86214fdc1cd463500270e6ac9071337665db",
+      "bytes": 1684,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/平台匯入實測紀錄.md",
+      "sha256": "f1021dc225bc1aa5b052b3af799e1eb2cfb303f5abd052f51be2dc39543bd8d7",
+      "bytes": 1921,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/教師手冊.md",
+      "sha256": "0bb54dc49989e86101bbe85db599fae158d5d55d4e6943834645c61eafb93fd0",
+      "bytes": 2030,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/母題庫空白範本.json",
+      "sha256": "56ecdfd5095f4e95ff9909ff3f7c1ee36237a2479377f376a4659443d8819941",
+      "bytes": 196,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "error_bank.json",
+      "sha256": "3f1a2e11448cdcb938f6d677ca18fb813b995b1f4e649c5b710aaad0ffb23880",
+      "bytes": 2920,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "error_key.md",
+      "sha256": "0da33332a726af01ad95d472f411a5510db316b16863f55a60ae2eb5aa8cba4e",
+      "bytes": 187,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "extra-data.js",
+      "sha256": "fc640dc50c8eea40a5a02a2ca44a97f6fd444cafa432aa3ec444b3426d736d31",
+      "bytes": 68648,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "index.html",
+      "sha256": "ff35a670e4257333a10bba2dcd9b1cce75b15882fb52aa54852ed5617e36b303",
+      "bytes": 5876,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "lab.html",
+      "sha256": "cf464f5f545fc6519811ba2989c299a05d7fd9a934f4422428258d511642ac07",
+      "bytes": 2829,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "lab.js",
+      "sha256": "4e0c12abdcb9b38f0a595b964395a2edf57f2a19abb563a1eaa8842e4248154e",
+      "bytes": 7402,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "master_bank.json",
+      "sha256": "eea82ecad262cf9bac5a2fd040a844df4e6c64db46e7838f5347cc957f23427d",
+      "bytes": 2959,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P01.png",
+      "sha256": "9ace51e3b2acaffc03ea4aa5c94f1c20b864f741eb231a54f8d0953c7f1a67b5",
+      "bytes": 67877,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P02.png",
+      "sha256": "121d8cd9ae700996b9ded64c5a47a290623d133d9ed49979319666f5c0d4a7f8",
+      "bytes": 50380,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P03.png",
+      "sha256": "519c28750324accc61b900fb4ed6647c54a1a2d181a4f1e5cfb76cb9018a05d9",
+      "bytes": 76927,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P04.png",
+      "sha256": "b9b524051d4240ab900405bb6e36c796d8c78df822ad3715054f669685f6f5e3",
+      "bytes": 62715,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P05.png",
+      "sha256": "fef995c874bb1e91a082db3e6123287698c45689a5626b948357310beaf6f4d7",
+      "bytes": 60980,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P06.png",
+      "sha256": "208dba795f86d9d888ba3e55b6f9c8ddf61bd5d264df33d1fa770db34699c4af",
+      "bytes": 63283,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P07.png",
+      "sha256": "9ad2399fdde3277735a17bd38fee244ae4bbdc8168d100fbad7416729bd0c1f2",
+      "bytes": 53739,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P08.png",
+      "sha256": "de8f5affca145616fdc93afb0babee4730d2d8efbf62fab104c2fab45774f89e",
+      "bytes": 54802,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P09.png",
+      "sha256": "9b74efe081d6049bcc2c50f12833d82cab2a80a380669b5d4fd132993d050396",
+      "bytes": 64108,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P10.png",
+      "sha256": "88668f3efdc05b3286aac9c24c1b5f3f018c4c1c356f54eded123f79ff42297d",
+      "bytes": 64206,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P11.png",
+      "sha256": "3f57daa17fb88966e844b1f85add98bdc6f2791a7734a37cfe3a3dec214e6d8e",
+      "bytes": 59177,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P12.png",
+      "sha256": "af3e3ed1dae4abbe77854ffe0554ec51d4269e53678e60035f208babfce4ac9e",
+      "bytes": 60803,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P13.png",
+      "sha256": "31af6205dc7fda83e244d48eadb931d33c08e2e55b8c3d650893304368689836",
+      "bytes": 59790,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P14.png",
+      "sha256": "0d7e4b65a08e87ecc770fb6de09e17af266003803d7e2cd5ba9fbfbe49f2dcf2",
+      "bytes": 57491,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P15.png",
+      "sha256": "18c50cf73b8f56fd4b3e7ca39f81377108160ec8cea1237d00b6a71f1d348b8e",
+      "bytes": 54095,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P16.png",
+      "sha256": "b8857a73e62c5355912870209f18391473cf09135e75c3faba84f51d41e3bddd",
+      "bytes": 56061,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P17.png",
+      "sha256": "a97ddc2f39f30bf58f2bfc49aaeceeeec24e93e3abb951ac3850253fec91642d",
+      "bytes": 58293,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P18.png",
+      "sha256": "e3216f29baa208b6dd8dce918ca07483b5ab92c10e4eb4255a12abf9d213cc44",
+      "bytes": 58515,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P19.png",
+      "sha256": "dbd4838534f8c3a142831b6da045e2f8aafa0b97bed47974dba5d7230b1e11f8",
+      "bytes": 64265,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P20.png",
+      "sha256": "e5a8cc0cbfd4e183a460181dcf0360c374adf86434c75550f1b31e23484c09a7",
+      "bytes": 51545,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P21.png",
+      "sha256": "df4eb4efea75e867a6a00f1d8155dd58540e1e8ddf93a433f5c7a44da480a738",
+      "bytes": 59688,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P22.png",
+      "sha256": "e3217e530bc64ab4a46f470201f451b575e460cda190a53cc05aa78251fd53b1",
+      "bytes": 67253,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P23.png",
+      "sha256": "0f70b9a59c6c2b57d9ee21ad85ec55b08d0e25a50c71651eda1d607700bb56ab",
+      "bytes": 59651,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P24.png",
+      "sha256": "e4800c689d48d59838c3c784f11bd6e82ea64196566174192e62af2bc6925e9b",
+      "bytes": 52609,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P25.png",
+      "sha256": "abef580cfc6f9fe2ae70361f37c3920a3e3cdc2c56cc4df8d8b7d0ce05752eab",
+      "bytes": 57452,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P26.png",
+      "sha256": "a34a1e0cc8a29fde64cd5c9db45814986057180f620b0635c0e8d57f440ab560",
+      "bytes": 60507,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P27.png",
+      "sha256": "bcbc0a88c3e29f01bfd67609570e1d9539d3dfa43f65815b5b485802f3474a42",
+      "bytes": 61928,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P28.png",
+      "sha256": "71d067e5bfdbaab55aac19f4fd47bdc22c9d36719c186b32a4aa33eea453cec6",
+      "bytes": 57866,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P29.png",
+      "sha256": "58a12746665ed25d948efc16ac456238fa26bdc4086ad146efcac53e0be83998",
+      "bytes": 62745,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P30.png",
+      "sha256": "a6deee8e205274ce40f0a0afe60fb265f3959da7f0e89f9b95d4177bb6765919",
+      "bytes": 64251,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P31.png",
+      "sha256": "909349baddd5f73698558de356890403f83f52ce1efbedf8d321b7d9e7a365d1",
+      "bytes": 53067,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P32.png",
+      "sha256": "55843d19d258f8ecafbafb2958aeb5f681f825676e583dbdd3c5a881c0db55ee",
+      "bytes": 51977,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P33.png",
+      "sha256": "fba81fb513ba164cfbfa224acb241a2eacf1ba6f35673adde9802236a5fd16cc",
+      "bytes": 70421,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P34.png",
+      "sha256": "8494893b5172998dda250d02c75d3f9c6624c33bab9ec80e8fe773a5a935f481",
+      "bytes": 58071,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P35.png",
+      "sha256": "41fa1bf8820d54df8070c9033680dfb5e5e2fb2c450f9dd55cfcf43946e9fab1",
+      "bytes": 56585,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slide-images/P36.png",
+      "sha256": "5b91298123f6424951eead1f7ff6c52886049f849e9c94d0acd973cb330e83ac",
+      "bytes": 62608,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "slides.html",
+      "sha256": "4dcaa2bb45644ad6039a559e453e5813f5653c3cbef25b4f5c6f09f49e215ce5",
+      "bytes": 19860,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "style.css",
+      "sha256": "2c63fd7def60a9e667fbcca31fcaefcdbc8a915b33798c4f90066e0d240d5084",
+      "bytes": 3246,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "subjects-data.js",
+      "sha256": "05e3d9ff25649384aebbf2e892b87ac4829494916947d5666d7a97b047b4213b",
+      "bytes": 23647,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "subjects.html",
+      "sha256": "d838d045b93460b85e8d3123ca70dd6ff74309bd54708852c89ff0d44f5ff0e8",
+      "bytes": 1782,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P01.webp",
+      "sha256": "5f4a01b065f7fdc21816ff6e8aef982c8a0a43d15d15979e66cf7147f1bb889b",
+      "bytes": 2602,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P02.webp",
+      "sha256": "7902092ef226a58188e49bde7427fd39df6826117741116a6b254b290c0d6058",
+      "bytes": 1830,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P03.webp",
+      "sha256": "a229598acab259d6cd8f2922da6ca8e8e254f271a5e472e483bee467457832d3",
+      "bytes": 2818,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P04.webp",
+      "sha256": "9b9129dfbfea32cb7968a94e6532f88671a458b841e1723ac8f476ba2048f1e4",
+      "bytes": 2214,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P05.webp",
+      "sha256": "231f01e594c63358bb95c44a3d69d87ca18ce27d7fd8ad38e1cc60161cbafb60",
+      "bytes": 2186,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P06.webp",
+      "sha256": "8c2bb3091deb94d39e1dfd6d0167302e412511ee5501b96b8dfd1fb73c9604e1",
+      "bytes": 2164,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P07.webp",
+      "sha256": "2901c7639bdb3d1ca3f7bca4baea94513da2a6288b4090762ffa9d83b7f618fb",
+      "bytes": 1990,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P08.webp",
+      "sha256": "27dff81c03061e42bd6b427a8ea1f69a460b225b4d39134967350fb743aa739d",
+      "bytes": 1988,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P09.webp",
+      "sha256": "44cce32a17ec75fbd8670ae6cf2a3c506745cb21d958faca45379c99400b6980",
+      "bytes": 2262,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P10.webp",
+      "sha256": "ba3be0be91070d40f468b35ff40e6940990fa619b02150109ef52aa73637f71d",
+      "bytes": 2220,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P11.webp",
+      "sha256": "2d65d48969228b330f0fb15ad4ab65a6701b8a66f8cb524659a2b31df6818685",
+      "bytes": 1998,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P12.webp",
+      "sha256": "49560bb226e5ddcf45d905729fc633c51c8a5af63e38b063962038b0fa1bae27",
+      "bytes": 2228,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P13.webp",
+      "sha256": "2475e03fa0443531d4c8bd6365c694b0f3521b2099b91622d7ad5b6cf3da4c6d",
+      "bytes": 2074,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P14.webp",
+      "sha256": "a530d7e0509e8800150c95dcd61d0283b7c61e20ae6bfa25cbac6c2df0ba4c2b",
+      "bytes": 1992,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P15.webp",
+      "sha256": "2b8b9546e05b16b00cd889a69204476bbbba92abeaca50d9d4e7fc84587becb4",
+      "bytes": 1776,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P16.webp",
+      "sha256": "d41c77ba428da8c2ea8a5bf23fc133434dbff77697805f7e6eaf1e7187f5f6c8",
+      "bytes": 1956,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P17.webp",
+      "sha256": "d55ac9a3f34a80d250be797dec359ad940a2741d7468ff51a5c02e98961c3f07",
+      "bytes": 1972,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P18.webp",
+      "sha256": "65e8746323f8c4ea19c0dc234afefb30f07ca73faaeb0ddac669c85c043fdb88",
+      "bytes": 2048,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P19.webp",
+      "sha256": "0d01302a4a684f9649a8628f8cb9e5a78b89dad8f650a895482c3eb7a15540c7",
+      "bytes": 2290,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P20.webp",
+      "sha256": "597c83b5e58fbaf89b1920845865eb0eb474a08f12d92cb19d3d28cc2ac5c7ce",
+      "bytes": 1748,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P21.webp",
+      "sha256": "b559f43125384334a5ddd4311dd417282d5dbe6208e911f9a3d1e0117f89f466",
+      "bytes": 2266,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P22.webp",
+      "sha256": "eeb3ea9775c5d516f3e4a4a0047df980879d059c500c3aaff8d44e97e0b99a75",
+      "bytes": 2458,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P23.webp",
+      "sha256": "51887fd9040c00f04ee4eb42382abc15b52d23b11a2a2388d1de9566aff4c493",
+      "bytes": 1976,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P24.webp",
+      "sha256": "7e1b2860176a90786fb46953bb0cb2024e812080c36621dd0c9b67c83bd117b6",
+      "bytes": 1866,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P25.webp",
+      "sha256": "c5b6cc4e5263faf5c901fa13970a9760b250953031b2c891fa175c715b14f233",
+      "bytes": 1958,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P26.webp",
+      "sha256": "aa2059209dbfc386622ea537828d54ec336b9421d1c2687477888f887f1ffdf5",
+      "bytes": 2022,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P27.webp",
+      "sha256": "0754bc8b761ddd83a82a1ec39b6c1e66e2afadaf394d77a13aebac8894436040",
+      "bytes": 2172,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P28.webp",
+      "sha256": "5cf4ebcbd450ba3690bfff5dbda25002962ee04cffd9fefefc37d546553eb88f",
+      "bytes": 2046,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P29.webp",
+      "sha256": "2c66cc5d67aeff57b94e3f297eb0f32bef5b098e53d501c9e5d41b88b6cc3c2f",
+      "bytes": 2038,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P30.webp",
+      "sha256": "3a568f7e4105c99a0a2c8439ebb90ad103d23d3a3d19b29a3da64722b9fc532f",
+      "bytes": 2398,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P31.webp",
+      "sha256": "cb465d1ad5a58e37e12afa3bb6acd574152bfc3cb843155e60e1869f631d60c8",
+      "bytes": 1796,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P32.webp",
+      "sha256": "47c79a3d167f8ef6c97394dd94b8acf26fc39a294ee1b0396be00e4cdd0b43b3",
+      "bytes": 1688,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P33.webp",
+      "sha256": "f46eabe7d8d8c9028d98968fb91d8aaa1d1288653ee450482cbf273a11899f2f",
+      "bytes": 2244,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P34.webp",
+      "sha256": "e16c424e9ae734266b6fa296811305de37594388649f80835820f12e5e8ff98b",
+      "bytes": 1982,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P35.webp",
+      "sha256": "f4525a20160b25489a668431723a70371a0e24f62b36b74abe5e7720ff49f6bb",
+      "bytes": 1958,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "thumbs/P36.webp",
+      "sha256": "2ca752f9505923d97ea9cd9674d5871d4806f51c5bd87e271348b91424a2a8c7",
+      "bytes": 1906,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "xlsx.full.min.js",
+      "sha256": "c9506197caf809a075b6dee1da0d36fb19da7158ffe8a88e7b0c96c5d8623c99",
+      "bytes": 881727,
+      "source": "SheetJS Community Edition 0.18.5",
+      "rights": "Apache-2.0，詳見 downloads/SheetJS-LICENSE.txt"
+    },
+    {
+      "path": "學習單.md",
+      "sha256": "d9a381fc6b39a9f68b8ac61e66445ce6547fa0a6d4965cbea81ef86e3ecb0a58",
+      "bytes": 483,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "提示詞純文字.txt",
+      "sha256": "922e03a1cea8ade95e5e89dbc0bd1b09481a89dfd4f1e30ebfb6d4951510e7fe",
+      "bytes": 1734,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "教材.txt",
+      "sha256": "3deccf9834a02cbc56ec9f322403e4b11daa41b2cbdc22876fb49d4eb0d2a456",
+      "bytes": 192,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "逐頁教學腳本.md",
+      "sha256": "8ea05cbf6a83614d93328ebce4054739111a9a09445bdb0443825314f16a340e",
+      "bytes": 17952,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    }
+  ]
+}

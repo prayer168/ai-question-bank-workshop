@@ -1,0 +1,74 @@
+[
+  {
+    "id": "D01",
+    "question": "AI出題完成就可以發布嗎？",
+    "answer": "否",
+    "explanation": "教師仍需查核核可"
+  },
+  {
+    "id": "D02",
+    "question": "單選題可有兩個同樣合理答案嗎？",
+    "answer": "否",
+    "explanation": "單選需唯一正解"
+  },
+  {
+    "id": "D03",
+    "question": "教材未提到的數據應怎麼處理？",
+    "answer": "標未知",
+    "explanation": "不得補造"
+  },
+  {
+    "id": "D04",
+    "question": "母題庫可重用嗎？",
+    "answer": "可以",
+    "explanation": "保留來源及解析"
+  },
+  {
+    "id": "D05",
+    "question": "格式合格代表內容正確嗎？",
+    "answer": "否",
+    "explanation": "格式與內容獨立"
+  },
+  {
+    "id": "D06",
+    "question": "審題前先看標答是否最佳？",
+    "answer": "否",
+    "explanation": "先獨立解題"
+  },
+  {
+    "id": "D07",
+    "question": "官方匯入限制如何確定？",
+    "answer": "核對當日官方範本",
+    "explanation": "介面與規格會變"
+  },
+  {
+    "id": "D08",
+    "question": "修訂題目後原核可是否保留？",
+    "answer": "否",
+    "explanation": "須重新核可"
+  },
+  {
+    "id": "D09",
+    "question": "學生個資可任意上傳外部AI嗎？",
+    "answer": "否",
+    "explanation": "避免不必要的個資"
+  },
+  {
+    "id": "D10",
+    "question": "題庫重複是否要檢查？",
+    "answer": "是",
+    "explanation": "避免無意重複"
+  },
+  {
+    "id": "D11",
+    "question": "AI審題能證明信效度嗎？",
+    "answer": "否",
+    "explanation": "仍需實際作答資料等證據"
+  },
+  {
+    "id": "D12",
+    "question": "匯入後應該做什麼？",
+    "answer": "逐題預覽比對",
+    "explanation": "核對正答及選項"
+  }
+]

@@ -53,8 +53,8 @@
     },
     {
       "path": "downloads/QA_STAGE_B.md",
-      "sha256": "b8f47eeefa50393d04391d2cdd34b89548e96f0e023d797d84f3c40db50a2e51",
-      "bytes": 4562,
+      "sha256": "320aeb14633dbc96845dcee061cd159cbf9b01200ea762b45edc8ee22f5f41a7",
+      "bytes": 5013,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -67,8 +67,8 @@
     },
     {
       "path": "downloads/slides-36.png.zip",
-      "sha256": "5d4d617307aface69c8262ef2a19678f2032f6fc7f93f5cebf8602a21ed78beb",
-      "bytes": 85299802,
+      "sha256": "1c1f85534bda989bb4ed0f7c8af3895b1f901d6bb9844940505005fffa8f82f2",
+      "bytes": 78992266,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -88,8 +88,8 @@
     },
     {
       "path": "downloads/workshop-36.pdf",
-      "sha256": "fca24435f2d6ee6f04d67af0c9e9034a6c374d2381963d192994e9fb864931df",
-      "bytes": 17854725,
+      "sha256": "1abcf1032abd3689e8c0ab7aa4d78783d3183b0a315eb06b1da6f04816b55153",
+      "bytes": 17778395,
       "source": "本次 image_gen 生圖及 content/slides.json 文字層；Chromium PDF；嵌入 Microsoft JhengHei 字型",
       "rights": "教材使用條件與嵌入字型授權待確認"
     },
@@ -109,8 +109,8 @@
     },
     {
       "path": "downloads/官方範本來源與版本.md",
-      "sha256": "3748b7515b53773df7d8400acb6d86214fdc1cd463500270e6ac9071337665db",
-      "bytes": 1684,
+      "sha256": "2926ad2e2eb805aefdf8fdaddd22c9ce3607575baa696452001852298fbe9911",
+      "bytes": 1993,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -137,15 +137,15 @@
     },
     {
       "path": "downloads/生圖提示詞及修訂紀錄.txt",
-      "sha256": "f8bb08843ef369e2a0aed79d11bfe29c78bfa7a79c5357cc3803e1970fb6ee1b",
-      "bytes": 14783,
+      "sha256": "662185d938d92f8d2e0bd82b03f5e7a87361400177c86ed2cb6570ee3cc00ee5",
+      "bytes": 15073,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
     {
       "path": "downloads/生圖校對清單.json",
-      "sha256": "23fdfc6f57f22ee6a1c4832c01dadee4d0715d95a5b20d6c75c8d4514db495cb",
-      "bytes": 22515,
+      "sha256": "7baa7081d50089811a01f025e40ec21d76330cdb8d65efa7b7f075b941930daf",
+      "bytes": 19774,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -153,6 +153,13 @@
       "path": "downloads/生圖校對稿說明.md",
       "sha256": "d78fb709ae56ebac7af40555e6724145d0efe0a032b7da655be290e96d1e1713",
       "bytes": 1478,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/逐頁生圖檢查.md",
+      "sha256": "571fa93259e6038fa99329312275bdb53f42e599eb174d13ab0f2aad406f153b",
+      "bytes": 3738,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -179,15 +186,15 @@
     },
     {
       "path": "index.html",
-      "sha256": "66f8422445e1cb22abb469250d33fda9de8228157e2a4de099ee0d8033dce328",
-      "bytes": 6342,
+      "sha256": "ce06b10c46571aec9115764252febeff0765a099825ea10e6a541f69a24dfcf1",
+      "bytes": 6471,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
     {
       "path": "lab.html",
-      "sha256": "cf464f5f545fc6519811ba2989c299a05d7fd9a934f4422428258d511642ac07",
-      "bytes": 2829,
+      "sha256": "00dc43e969588a9f12fea51ef7267a45ae4b469f84bf27e348a41cfec8dd999b",
+      "bytes": 2867,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -202,6 +209,13 @@
       "path": "master_bank.json",
       "sha256": "eea82ecad262cf9bac5a2fd040a844df4e6c64db46e7838f5347cc957f23427d",
       "bytes": 2959,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "screen-flow.js",
+      "sha256": "fb53e792dd7cf46587f2e649255c71e927ceaa80d1633a58315554e8b71d8771",
+      "bytes": 8614,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -326,8 +340,8 @@
     },
     {
       "path": "slide-images/P09.webp",
-      "sha256": "5ff79c5f090457af1f69ae6788cd261581f664117c15752a111cb90cf52bf0f9",
-      "bytes": 236008,
+      "sha256": "8c689ffa8928e8b1de414cc12223cdc538d17f5a18d600a7f2a5dd6c1ec39c4e",
+      "bytes": 201642,
       "source": "本次內建 image_gen 逐頁生成，選用圖來源見 downloads/生圖校對清單.json",
       "rights": "AI 生圖校對稿；使用權與教師核可待確認"
     },
@@ -452,8 +466,8 @@
     },
     {
       "path": "slide-images/P18.webp",
-      "sha256": "8e055f5b7c5251a1fa020e4f0017fa748f1e9f18d8d774dcc0eb9ca3e4a9af3f",
-      "bytes": 259918,
+      "sha256": "a6ae7638cb6c1ad030d10998adb352d86f3705e1adf860febc9d92d9d459d2c8",
+      "bytes": 220912,
       "source": "本次內建 image_gen 逐頁生成，選用圖來源見 downloads/生圖校對清單.json",
       "rights": "AI 生圖校對稿；使用權與教師核可待確認"
     },
@@ -711,15 +725,15 @@
     },
     {
       "path": "slides.html",
-      "sha256": "492e02de0e90f5244a7207e9ea6b5b1d0ecdb22a2aa3c09bf26ee37cf73f5582",
-      "bytes": 11835681,
+      "sha256": "ea03b06954b56f7eac8712ffe79658dae80a4fb6aa46aa10c3a75941ec6da9e6",
+      "bytes": 11738378,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
     {
       "path": "style.css",
-      "sha256": "2c63fd7def60a9e667fbcca31fcaefcdbc8a915b33798c4f90066e0d240d5084",
-      "bytes": 3246,
+      "sha256": "df09a27f9f87f1d746b3e23d7c7a06ef93fd515113b2bc914930e2e6a22616bc",
+      "bytes": 8058,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -732,8 +746,8 @@
     },
     {
       "path": "subjects.html",
-      "sha256": "d838d045b93460b85e8d3123ca70dd6ff74309bd54708852c89ff0d44f5ff0e8",
-      "bytes": 1782,
+      "sha256": "82973f6d12e186852a56dadc1b2dcd5bd3ad88fa8c720fe5b9480fcbf4b99ff9",
+      "bytes": 1820,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -795,8 +809,8 @@
     },
     {
       "path": "thumbs/P09.webp",
-      "sha256": "28767070368d64971d7d9935b39d54f60c48d58d11004a64448c9d6c85af7e13",
-      "bytes": 12914,
+      "sha256": "231b6ff2c96e8e3d49fab38a5a9a588f068786caf70af4070973d9571aea8364",
+      "bytes": 12892,
       "source": "本次內建 image_gen 逐頁生成，選用圖來源見 downloads/生圖校對清單.json",
       "rights": "AI 生圖校對稿；使用權與教師核可待確認"
     },
@@ -858,8 +872,8 @@
     },
     {
       "path": "thumbs/P18.webp",
-      "sha256": "7124be4dcb1f9f3de815c18e4cb800dee2bca4214550752ac916c966619b078c",
-      "bytes": 13528,
+      "sha256": "a747ae79673f8cc3f41c2bbd8331408a30897953acec83667ed70cbc34430b26",
+      "bytes": 13554,
       "source": "本次內建 image_gen 逐頁生成，選用圖來源見 downloads/生圖校對清單.json",
       "rights": "AI 生圖校對稿；使用權與教師核可待確認"
     },

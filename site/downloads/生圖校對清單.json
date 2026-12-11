@@ -10,9 +10,7 @@
     "sha256": "d45f4174827f9b657e75ae008fa1542f724029f30e9e6668c3bc86fdb371591e",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P01.png",
-    "site_image": "slide-images/P01.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P02",
@@ -25,9 +23,7 @@
     "sha256": "2f6d5e8902562b3e8759fc92861fcdeb344cd4c42d2d04bbcae0d3a7ae6e838f",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P02.png",
-    "site_image": "slide-images/P02.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P03",
@@ -40,9 +36,7 @@
     "sha256": "a4df1ea725de18d0aa409b095f2981c8bf40e099b3110bcc9a16473ce7b82d32",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P03.png",
-    "site_image": "slide-images/P03.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P04",
@@ -55,9 +49,7 @@
     "sha256": "002914c9db53fc32fc9ae6a0e98a392a4ee85d50a21e260c62256622a61798b1",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P04.png",
-    "site_image": "slide-images/P04.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P05",
@@ -70,9 +62,7 @@
     "sha256": "5973ad9096e494738e5f8cbd59fd113693a095308b93118817c17ae441d5bca8",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P05.png",
-    "site_image": "slide-images/P05.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P06",
@@ -85,9 +75,7 @@
     "sha256": "a4e67ce5c0b14ec1c17e7c89edf9f0ca9d9eea92a643d2b5776020402c46e84d",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P06.png",
-    "site_image": "slide-images/P06.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P07",
@@ -100,9 +88,7 @@
     "sha256": "b02dfec69c29c3f9e79b9db172f661d10c46d5b5a239bdead1745d08b0ebbbe9",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P07.png",
-    "site_image": "slide-images/P07.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P08",
@@ -115,9 +101,7 @@
     "sha256": "31a8effd76c554c6a72999130b1242c3aa040d6d721d80cad1e06b44542363d7",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P08.png",
-    "site_image": "slide-images/P08.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P09",
@@ -126,13 +110,11 @@
     "screen_text": "官方範本、題幹、選項、時間與答案欄；依當日版本核對",
     "speaker_note": "現場展示已核對的範本；未核對不得填數字限制",
     "visual": "欄位映射圖",
-    "selected_image": "P09.png",
-    "sha256": "b472fee3fe7f377d23aff12382652277f600207ed9960b3b9579f1dea1f0984b",
+    "selected_image": "P09-r2.png",
+    "sha256": "29b47c30d1e5eebc9c83739d9817bb191b408996a1111bdc8eea6e67ba01c018",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P09.png",
-    "site_image": "slide-images/P09.webp"
+    "note": "助理已逐頁檢查並修訂；教師最終審核仍為 HOLD。"
   },
   {
     "id": "P10",
@@ -145,9 +127,7 @@
     "sha256": "704d982375a4f72d66953a712d552616014f64e4def4e9b708cb4075be19ddff",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P10.png",
-    "site_image": "slide-images/P10.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P11",
@@ -160,9 +140,7 @@
     "sha256": "4d7a7dad50ab17029e2ebdb5ade8335f48776401325f970299ecaa1e79edb0d0",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P11.png",
-    "site_image": "slide-images/P11.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P12",
@@ -175,9 +153,7 @@
     "sha256": "616c8a09e04dcdab9aa08ebb2534f651b02809b72cd5294fd3187dab39d4f246",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P12.png",
-    "site_image": "slide-images/P12.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P13",
@@ -190,9 +166,7 @@
     "sha256": "11a7c8c9591971f911790e8cd9868c886513df6da4b766970ee9416cdb867b2b",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P13.png",
-    "site_image": "slide-images/P13.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P14",
@@ -205,9 +179,7 @@
     "sha256": "a25459a36ce1b3eb2710f42140628c841c9497bac7ceb819a21157862d326061",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P14.png",
-    "site_image": "slide-images/P14.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P15",
@@ -220,9 +192,7 @@
     "sha256": "44914c29a7ebcd69d53e789e2c52e55d956725a8ffd91503ae30bf60d298bb10",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P15.png",
-    "site_image": "slide-images/P15.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P16",
@@ -235,9 +205,7 @@
     "sha256": "7e9f539cdfda95e62175370c1ac4b7adcf8dcef5f87fef8b9d53b863f897bb84",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P16.png",
-    "site_image": "slide-images/P16.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P17",
@@ -250,9 +218,7 @@
     "sha256": "c7f99898bdb7504852d0f1b96dfdf4206b8ef28a19ce19c426ab9b3800bb49a7",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P17.png",
-    "site_image": "slide-images/P17.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P18",
@@ -260,14 +226,12 @@
     "slot": "10:35–11:00",
     "screen_text": "選教材→設定→生成5題→初檢→匯入草稿",
     "speaker_note": "3+4+6+5+7分鐘；必要時使用現成檔",
-    "visual": "25分鐘倒數與清單",
-    "selected_image": "P18.png",
-    "sha256": "ebaf839f41d52d42ae46e70e6392de0a9b430b76d37ce34b584a631c013cc85d",
+    "visual": "25分鐘實作與清單；非計時器",
+    "selected_image": "P18-r2.png",
+    "sha256": "0dee26056030b4b008c1886f0f3ae2a956399a8439962342bcd8c073d7896d73",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P18.png",
-    "site_image": "slide-images/P18.webp"
+    "note": "助理已逐頁檢查並修訂；教師最終審核仍為 HOLD。"
   },
   {
     "id": "P19",
@@ -280,9 +244,7 @@
     "sha256": "747bb661604fa16b2cc51bcc96d4768d9e3a51e59e0a9a5025efe5eea39b78c3",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P19.png",
-    "site_image": "slide-images/P19.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P20",
@@ -295,9 +257,7 @@
     "sha256": "4907abb30b9851a7455130ba2778ec9a75ba04f175f0240656c06fc3c85bd9d1",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P20.png",
-    "site_image": "slide-images/P20.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P21",
@@ -310,9 +270,7 @@
     "sha256": "981ce802d16d828e9f2f3ced19beecdf47d5308b887672050a2577e127f75830",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P21.png",
-    "site_image": "slide-images/P21.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P22",
@@ -325,9 +283,7 @@
     "sha256": "dad9089651695ca45a2b4b874ffd01dcecb8077db1f90253eed06dfcb94e73fe",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P22.png",
-    "site_image": "slide-images/P22.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P23",
@@ -340,9 +296,7 @@
     "sha256": "e10d456a3c7982e62a69f1b3b3ef454c5b8cb2514b21079d9401369cf546dab3",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P23.png",
-    "site_image": "slide-images/P23.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P24",
@@ -355,9 +309,7 @@
     "sha256": "3ad22f90743d81aaceb14a6f7beb7696f825e958a6e4d9922beddc89f3b9a234",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P24.png",
-    "site_image": "slide-images/P24.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P25",
@@ -370,9 +322,7 @@
     "sha256": "0e22dab1e214a5e80dec27ffdd74bd6412510606a46e7f36c482068a764a7129",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P25.png",
-    "site_image": "slide-images/P25.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P26",
@@ -385,9 +335,7 @@
     "sha256": "2580444785185953430a73fb24c26ea41816af63f02cf6facc12f6f0984ee86b",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P26.png",
-    "site_image": "slide-images/P26.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P27",
@@ -400,9 +348,7 @@
     "sha256": "8826db5e947dd0ea1cfb74ffe4d45c8f45300d861105216b8929db5f0a9631f3",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P27.png",
-    "site_image": "slide-images/P27.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P28",
@@ -415,9 +361,7 @@
     "sha256": "92c9ad8caed68e9bf4c62dfba616bdc898d950e0c8db58c67dd7665c7bd01177",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P28.png",
-    "site_image": "slide-images/P28.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P29",
@@ -430,9 +374,7 @@
     "sha256": "f327765c7665083b996e8b59a01fffaf92e4538ed6599cf634bda90b95efae8f",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P29.png",
-    "site_image": "slide-images/P29.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P30",
@@ -445,9 +387,7 @@
     "sha256": "622e39fe588240b237929e197d36cc1e7df79f9d37c43337848dda230cd15ea4",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P30.png",
-    "site_image": "slide-images/P30.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P31",
@@ -460,9 +400,7 @@
     "sha256": "62e3087a21f4e535089fe51ce5d441821cf944c5f057d762f6d257698084d012",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P31.png",
-    "site_image": "slide-images/P31.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P32",
@@ -475,9 +413,7 @@
     "sha256": "24d253561571e336dff5b2ea589f174e7fb2a53605d7657f824a09e78f666367",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P32.png",
-    "site_image": "slide-images/P32.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P33",
@@ -490,9 +426,7 @@
     "sha256": "707dce5de2d84708153b74c55f0817509b56b32f07aef2d1c68df05e49cc2679",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P33.png",
-    "site_image": "slide-images/P33.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P34",
@@ -505,9 +439,7 @@
     "sha256": "253ab4c1e4c3c119adcb7e4c747848724111e5c663a0e2d798e2c82eddcd1036",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P34.png",
-    "site_image": "slide-images/P34.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P35",
@@ -520,9 +452,7 @@
     "sha256": "4d54bbe2dd4009728a32667f22a66d8ae46a522c8b77d774c0d964862e8cdada",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P35.png",
-    "site_image": "slide-images/P35.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   },
   {
     "id": "P36",
@@ -535,8 +465,6 @@
     "sha256": "c3c8753c020e6c0e9011b33fda6fd090e9b60ed9604184632f343cfcc8c70e08",
     "generation": "built-in image_gen",
     "review_status": "REVIEW",
-    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。",
-    "archive_file": "P36.png",
-    "site_image": "slide-images/P36.webp"
+    "note": "已產生，尚待教師逐頁確認中文字、教學內容與平台示意。"
   }
 ]

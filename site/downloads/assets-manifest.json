@@ -3,6 +3,13 @@
   "description": "本機網站及下載資源清單；不代表驗收通過。",
   "files": [
     {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
+      "rights": "教材使用條件待教師確認"
+    },
+    {
       "path": "app.js",
       "sha256": "54443806ded216b6cfa6564ddc034d8312d27da09c6d7e20a1ef8bcd3ee9f3ef",
       "bytes": 6852,
@@ -88,8 +95,8 @@
     },
     {
       "path": "downloads/平台匯入實測紀錄.md",
-      "sha256": "f1021dc225bc1aa5b052b3af799e1eb2cfb303f5abd052f51be2dc39543bd8d7",
-      "bytes": 1921,
+      "sha256": "eefb16dfdf0592c39f437a9d374c4b0b1ae06c2dce3e3fad5f607ffed8b80b6c",
+      "bytes": 1856,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -130,7 +137,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "ff35a670e4257333a10bba2dcd9b1cce75b15882fb52aa54852ed5617e36b303",
+      "sha256": "6d60cfb0ae0e6f82c1f115972e7903f8870b264059e971dcaf764a3e050d7fd9",
       "bytes": 5876,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"

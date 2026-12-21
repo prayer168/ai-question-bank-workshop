@@ -25,3 +25,6 @@ button,.hero-primary,.hero-secondary{font:inherit;min-height:42px;border-radius:
 @media screen and (max-height:700px){#quiz>p{display:none}#questions .card h3{font-size:15px;line-height:1.25}#questions fieldset{padding:2px 8px;margin:3px 0}#questions fieldset label{line-height:1.2}#questions .card>p{font-size:13px;line-height:1.25}#promptList .card p{font-size:13px;line-height:1.35}}
 
 @media screen and (max-height:700px){#stage,#stage img{max-height:18vh}#player:fullscreen #stage,#player:fullscreen #stage img{max-height:none}}
+
+#promptList{grid-template-columns:minmax(0,1fr)}
+#promptList .practice-prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}

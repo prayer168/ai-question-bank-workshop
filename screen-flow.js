@@ -48,7 +48,7 @@
     const sheetPage=pages.at(-1),sheetPager=sheets.querySelector('.item-pager');if(sheetPager)sheetPage.append(sheetPager);
     screen('學習單備份與列印',[...sheets.children].filter(x=>!x.matches('h2,p,.grid')));
     paginate(quiz.querySelector('#questions'));const qbar=quiz.querySelector('.item-pager');screen('形成性檢核',[quiz.querySelector('p'),quiz.querySelector('#questions'),qbar],'quiz');
-    paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen('AI 提示詞',[prompts.querySelector('#promptList'),pbar],'prompts');
+    paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[prompts.querySelector('#promptList'),pbar],'prompts');
     paginate(resources.querySelector('.grid'),3);const rbar=resources.querySelector('.item-pager');screen('教師資源',[resources.querySelector('.grid'),rbar,resources.querySelector('p'),...resources.querySelectorAll(':scope > a')],'resources');
   }else if(document.querySelector('#subjectList')){
     const s=originals[0],list=s.querySelector('#subjectList');

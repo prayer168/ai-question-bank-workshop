@@ -27,7 +27,12 @@ for (const prompt of PRACTICE_PROMPTS) {
   };
   const actions = document.createElement('div');
   actions.className = 'toolbar';
-  actions.append(button, status);
+  const returnLink = document.createElement('a');
+  returnLink.className = 'hero-secondary';
+  returnLink.dataset.returnSlide = prompt.page;
+  returnLink.href = '#slide-' + prompt.page;
+  returnLink.textContent = '返回簡報';
+  actions.append(button, returnLink, status);
   card.append(title, references, actions, text);
   $('#promptList').append(card);
 }

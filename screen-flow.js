@@ -3,6 +3,7 @@
   const main=document.querySelector('main'); if(!main)return;
   const originals=[...main.children].filter(x=>x.tagName==='SECTION');
   const pages=[]; const destinations={};
+  let selectPrompt;
   function screen(title,nodes,anchor){
     const s=document.createElement('section'); s.className='screen';
     if(title){const h=document.createElement('h2');h.textContent=title;s.append(h)}
@@ -19,6 +20,13 @@
     prev.textContent='← 上一項';next.textContent='下一項 →';status.setAttribute('aria-live','polite');
     function render(){items.forEach((x,i)=>x.hidden=i<page*perPage||i>=(page+1)*perPage);prev.disabled=page===0;next.disabled=(page+1)*perPage>=items.length;status.textContent=`${page+1} / ${Math.ceil(items.length/perPage)}`}
     prev.onclick=()=>{page--;render()};next.onclick=()=>{page++;render()};bar.append(prev,status,next);root.after(bar);render();
+    return id => {
+      const index = items.findIndex(item => item.id === id);
+      if (index < 0) return false;
+      page = Math.floor(index / perPage);
+      render();
+      return true;
+    };
   }
   if(document.querySelector('#slideImage')){
     const [hero,timeline,slides,work,cross,sheets,quiz,prompts,resources]=originals;
@@ -48,7 +56,7 @@
     const sheetPage=pages.at(-1),sheetPager=sheets.querySelector('.item-pager');if(sheetPager)sheetPage.append(sheetPager);
     screen('學習單備份與列印',[...sheets.children].filter(x=>!x.matches('h2,p,.grid')));
     paginate(quiz.querySelector('#questions'));const qbar=quiz.querySelector('.item-pager');screen('形成性檢核',[quiz.querySelector('p'),quiz.querySelector('#questions'),qbar],'quiz');
-    paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[prompts.querySelector('#promptList'),pbar],'prompts');
+    selectPrompt=paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[prompts.querySelector('#promptList'),pbar],'prompts');
     paginate(resources.querySelector('.grid'),3);const rbar=resources.querySelector('.item-pager');screen('教師資源',[resources.querySelector('.grid'),rbar,resources.querySelector('p'),...resources.querySelectorAll(':scope > a')],'resources');
   }else if(document.querySelector('#subjectList')){
     const s=originals[0],list=s.querySelector('#subjectList');
@@ -77,6 +85,19 @@
   let current=0;
   function showScreen(i){current=Math.max(0,Math.min(pages.length-1,i));pages.forEach((x,j)=>x.hidden=j!==current);back.disabled=current===0;forward.disabled=current===pages.length-1;count.textContent=`${current+1} / ${pages.length}`;window.scrollTo(0,0)}
   back.onclick=()=>showScreen(current-1);forward.onclick=()=>showScreen(current+1);
-  function navigate(){const id=decodeURIComponent(location.hash.slice(1));if(destinations[id])showScreen(pages.indexOf(destinations[id]))}
-  window.addEventListener('hashchange',navigate);document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const id=a.getAttribute('href').slice(1);if(destinations[id])showScreen(pages.indexOf(destinations[id]))}));showScreen(0);navigate();
+  function navigate(id = decodeURIComponent(location.hash.slice(1))) {
+    if (selectPrompt?.(id)) {
+      const screen = destinations.prompts;
+      showScreen(pages.indexOf(screen));
+      screen.scrollTop = 0;
+      return;
+    }
+    if (destinations[id]) showScreen(pages.indexOf(destinations[id]));
+  }
+  window.addEventListener('hashchange', () => navigate());
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => navigate(link.getAttribute('href').slice(1)));
+  });
+  showScreen(0);
+  navigate();
 })();

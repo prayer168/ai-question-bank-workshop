@@ -67,8 +67,8 @@ const PRACTICE_PROMPTS = [
   }
 ];
 
-function updatePracticePromptLink(link, page, path = '') {
+function updatePracticePromptLink(link, page, standalone = false) {
   const hasPrompt = PRACTICE_PROMPTS.some(prompt => prompt.page === page);
   link.hidden = !hasPrompt;
-  if (hasPrompt) link.href = path + '#prompt-' + page;
+  if (hasPrompt) link.href = standalone ? 'index.html#prompt-' + page + '-standalone' : '#prompt-' + page;
 }

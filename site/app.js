@@ -40,7 +40,12 @@ for (const prompt of PRACTICE_PROMPTS) {
   returnLink.dataset.returnSlide = prompt.page;
   returnLink.href = '#slide-' + prompt.page;
   returnLink.textContent = '返回簡報';
-  actions.append(button, returnLink, status);
+  const directoryReturn = document.createElement('a');
+  directoryReturn.className = 'hero-secondary';
+  directoryReturn.dataset.returnDirectory = '';
+  directoryReturn.href = '#prompt-directory';
+  directoryReturn.textContent = '返回目錄';
+  actions.append(button, directoryReturn, returnLink, status);
   card.append(title, references, actions, text);
   $('#promptList').append(card);
 }

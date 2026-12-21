@@ -11,6 +11,14 @@ for (const prompt of PRACTICE_PROMPTS) {
   card.id = 'prompt-' + prompt.page;
   const title = document.createElement('h3');
   title.textContent = prompt.page + '｜' + prompt.title;
+  title.tabIndex = -1;
+  const directoryEntry = document.createElement('li');
+  const directoryLink = document.createElement('a');
+  directoryLink.dataset.promptPage = prompt.page;
+  directoryLink.href = '#prompt-' + prompt.page + '-list';
+  directoryLink.textContent = prompt.page + '｜' + prompt.title.replace(/^PR[0-9]+ /, '');
+  directoryEntry.append(directoryLink);
+  $('#promptDirectory ul').append(directoryEntry);
   const references = document.createElement('p');
   references.textContent = prompt.references;
   const text = document.createElement('p');

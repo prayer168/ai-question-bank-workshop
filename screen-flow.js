@@ -5,6 +5,8 @@
   const pages=[]; const destinations={};
   let selectPrompt;
   let promptReturnLinks = [];
+  let promptDirectory;
+  let promptDirectoryLinks = [];
   function screen(title,nodes,anchor){
     const s=document.createElement('section'); s.className='screen';
     if(title){const h=document.createElement('h2');h.textContent=title;s.append(h)}
@@ -57,8 +59,10 @@
     const sheetPage=pages.at(-1),sheetPager=sheets.querySelector('.item-pager');if(sheetPager)sheetPage.append(sheetPager);
     screen('學習單備份與列印',[...sheets.children].filter(x=>!x.matches('h2,p,.grid')));
     paginate(quiz.querySelector('#questions'));const qbar=quiz.querySelector('.item-pager');screen('形成性檢核',[quiz.querySelector('p'),quiz.querySelector('#questions'),qbar],'quiz');
+    promptDirectory = prompts.querySelector('#promptDirectory');
+    promptDirectoryLinks = [...promptDirectory.querySelectorAll('[data-prompt-page]')];
     promptReturnLinks = [...prompts.querySelectorAll('[data-return-slide]')];
-    selectPrompt=paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[prompts.querySelector('#promptList'),pbar],'prompts');
+    selectPrompt=paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[promptDirectory,prompts.querySelector('#promptList'),pbar],'prompts');
     paginate(resources.querySelector('.grid'),3);const rbar=resources.querySelector('.item-pager');screen('教師資源',[resources.querySelector('.grid'),rbar,resources.querySelector('p'),...resources.querySelectorAll(':scope > a')],'resources');
   }else if(document.querySelector('#subjectList')){
     const s=originals[0],list=s.querySelector('#subjectList');
@@ -87,6 +91,14 @@
   let current=0;
   function showScreen(i){current=Math.max(0,Math.min(pages.length-1,i));pages.forEach((x,j)=>x.hidden=j!==current);back.disabled=current===0;forward.disabled=current===pages.length-1;count.textContent=`${current+1} / ${pages.length}`;window.scrollTo(0,0)}
   back.onclick=()=>showScreen(current-1);forward.onclick=()=>showScreen(current+1);
+  function updatePromptNavigation(origin, standalone = false) {
+    const returnPath = standalone ? 'slides.html' : '';
+    for (const link of promptReturnLinks) {
+      link.href = returnPath + '#slide-' + (origin ?? link.dataset.returnSlide);
+    }
+    const suffix = origin ? '-from-' + origin + (standalone ? '-standalone' : '') : '-list';
+    for (const link of promptDirectoryLinks) link.href = '#prompt-' + link.dataset.promptPage + suffix;
+  }
   function navigate(id = decodeURIComponent(location.hash.slice(1))) {
     const slide = /^slide-P(0[1-9]|[12][0-9]|3[0-6])$/.exec(id);
     if (slide && destinations.slides) {
@@ -96,17 +108,20 @@
       screen.scrollTop = 0;
       return;
     }
-    const prompt = /^prompt-(P[0-9]{2})(-standalone)?$/.exec(id);
+    const prompt = /^prompt-(P[0-9]{2})(?:-(list|standalone)|-from-(P[0-9]{2})(-standalone)?)?$/.exec(id);
     if (prompt && selectPrompt?.('prompt-' + prompt[1])) {
-      const returnPath = prompt[2] ? 'slides.html' : '';
-      for (const link of promptReturnLinks) link.href = returnPath + '#slide-' + prompt[1];
+      const origin = prompt[2] === 'list' ? undefined : (prompt[3] ?? prompt[1]);
+      updatePromptNavigation(origin, prompt[2] === 'standalone' || Boolean(prompt[4]));
+      promptDirectory.open = false;
       const screen = destinations.prompts;
       showScreen(pages.indexOf(screen));
       screen.scrollTop = 0;
+      document.getElementById('prompt-' + prompt[1]).querySelector('h3').focus({preventScroll: true});
       return;
     }
-    if (id === 'prompts') {
-      for (const link of promptReturnLinks) link.href = '#slide-' + link.dataset.returnSlide;
+    if (id === 'prompts' && promptDirectory) {
+      updatePromptNavigation();
+      promptDirectory.open = true;
     }
     if (destinations[id]) showScreen(pages.indexOf(destinations[id]));
   }

@@ -66,3 +66,9 @@ const PRACTICE_PROMPTS = [
     "text": "依我提供的教材、藍圖、母題庫、驗證結果、變更表與平台預覽紀錄，摘要學習單 A 到 F。每一欄用 1–3 句，引用實際題號與證據；平台分 Kahoot! 和 Wayground 分別說明匯入狀態、差異與待辦。未匯入寫「未實測」。再整理一段約一分鐘的分享稿，包含一道代表題、一個修正及下一次可重用的做法。"
   }
 ];
+
+function updatePracticePromptLink(link, page, path = '') {
+  const hasPrompt = PRACTICE_PROMPTS.some(prompt => prompt.page === page);
+  link.hidden = !hasPrompt;
+  if (hasPrompt) link.href = path + '#prompt-' + page;
+}

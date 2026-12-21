@@ -186,8 +186,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "eba34e1230c44526a94f7024869fd5519aa5131f495103c8fa32f75d4b0e6919",
-      "bytes": 6408,
+      "sha256": "73ec849234669dbec114b2d5ced06f1b8b142891860cf16b3e8c0c603c437edf",
+      "bytes": 7065,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
     },
@@ -1037,6 +1037,27 @@
       "bytes": 17952,
       "source": "本工作坊 Stage A 交付內容或本次製作；教師審核待完成",
       "rights": "教材使用條件待教師確認"
+    },
+    {
+      "path": "downloads/Kahoot-water-5-import.xlsx",
+      "sha256": "3134c2b0d6fdb58e76891ff3bb77c45ad8ea7b82a57301edaaba1c1e5985b5f5",
+      "bytes": 19580,
+      "source": "12/26 研習節水五題，依 Kahoot! 官方範本轉換並實際匯入草稿",
+      "rights": "研習練習用；官方範本依 Kahoot! 原網站條款使用"
+    },
+    {
+      "path": "downloads/Wayground-water-5-import.xlsx",
+      "sha256": "577b455236482c4f94dae8f6c704ed0806f12b0ff857e58d53d2608ef4c34262",
+      "bytes": 19335,
+      "source": "12/26 研習節水五題，依 Wayground 官方範本轉換並實際匯入草稿",
+      "rights": "研習練習用；官方範本依 Wayground 原網站條款使用"
+    },
+    {
+      "path": "downloads/water-saving-bank.json",
+      "sha256": "351e3a0f579e838a508602babcefc0d3d105fa4911a58aeafda47ae042311d4b",
+      "bytes": 3617,
+      "source": "12/26 研習節水實作母題庫；五題已通過兩平台草稿匯入核對",
+      "rights": "研習練習用；教師核可前保留草稿狀態"
     }
   ]
 }

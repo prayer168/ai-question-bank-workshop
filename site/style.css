@@ -28,3 +28,8 @@ button,.hero-primary,.hero-secondary{font:inherit;min-height:42px;border-radius:
 
 #promptList{grid-template-columns:minmax(0,1fr)}
 #promptList .practice-prompt-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+
+#promptDirectory{margin:0 0 12px;border:1px solid #d8e3df;border-radius:8px;padding:8px 12px}
+#promptDirectory summary{cursor:pointer;font-weight:600}
+#promptDirectory ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:6px;margin:8px 0 0;padding:0}
+#promptDirectory a{display:flex;align-items:center;min-height:44px;padding:6px 8px;border-radius:6px;background:#edf2ed}

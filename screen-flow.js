@@ -7,6 +7,7 @@
   let promptReturnLinks = [];
   let promptDirectory;
   let promptDirectoryLinks = [];
+  let directoryReturns = [];
   function screen(title,nodes,anchor){
     const s=document.createElement('section'); s.className='screen';
     if(title){const h=document.createElement('h2');h.textContent=title;s.append(h)}
@@ -61,6 +62,7 @@
     paginate(quiz.querySelector('#questions'));const qbar=quiz.querySelector('.item-pager');screen('形成性檢核',[quiz.querySelector('p'),quiz.querySelector('#questions'),qbar],'quiz');
     promptDirectory = prompts.querySelector('#promptDirectory');
     promptDirectoryLinks = [...promptDirectory.querySelectorAll('[data-prompt-page]')];
+    directoryReturns = [...prompts.querySelectorAll('[data-return-directory]')];
     promptReturnLinks = [...prompts.querySelectorAll('[data-return-slide]')];
     selectPrompt=paginate(prompts.querySelector('#promptList'));const pbar=prompts.querySelector('.item-pager');screen(prompts.querySelector('h2').textContent,[promptDirectory,prompts.querySelector('#promptList'),pbar],'prompts');
     paginate(resources.querySelector('.grid'),3);const rbar=resources.querySelector('.item-pager');screen('教師資源',[resources.querySelector('.grid'),rbar,resources.querySelector('p'),...resources.querySelectorAll(':scope > a')],'resources');
@@ -98,6 +100,7 @@
     }
     const suffix = origin ? '-from-' + origin + (standalone ? '-standalone' : '') : '-list';
     for (const link of promptDirectoryLinks) link.href = '#prompt-' + link.dataset.promptPage + suffix;
+    for (const link of directoryReturns) link.href = '#prompt-directory' + (origin ? suffix : '');
   }
   function navigate(id = decodeURIComponent(location.hash.slice(1))) {
     const slide = /^slide-P(0[1-9]|[12][0-9]|3[0-6])$/.exec(id);
@@ -119,9 +122,15 @@
       document.getElementById('prompt-' + prompt[1]).querySelector('h3').focus({preventScroll: true});
       return;
     }
-    if (id === 'prompts' && promptDirectory) {
-      updatePromptNavigation();
+    const directory = /^prompt-directory(?:-from-(P[0-9]{2})(-standalone)?)?$/.exec(id);
+    if (promptDirectory && (directory || id === 'prompts')) {
+      updatePromptNavigation(directory?.[1], Boolean(directory?.[2]));
       promptDirectory.open = true;
+      const screen = destinations.prompts;
+      showScreen(pages.indexOf(screen));
+      screen.scrollTop = 0;
+      if (directory) promptDirectory.querySelector('summary').focus({preventScroll: true});
+      return;
     }
     if (destinations[id]) showScreen(pages.indexOf(destinations[id]));
   }

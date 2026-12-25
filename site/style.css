@@ -33,3 +33,13 @@ button,.hero-primary,.hero-secondary{font:inherit;min-height:42px;border-radius:
 #promptDirectory summary{cursor:pointer;font-weight:600}
 #promptDirectory ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:6px;margin:8px 0 0;padding:0}
 #promptDirectory a{display:flex;align-items:center;min-height:44px;padding:6px 8px;border-radius:6px;background:#edf2ed}
+
+/* In fullscreen, the slide uses the whole viewport at its original ratio. */
+#player #slideExitFull{display:none}
+#player:fullscreen{position:relative;box-sizing:border-box;width:100%;height:100%;padding:0;margin:0;overflow:hidden;background:#102c3d}
+#player:fullscreen #stage{position:absolute;inset:0;width:100%;height:100%;max-height:none;padding:0;aspect-ratio:auto}
+#player:fullscreen #stage img{width:100%;height:100%;max-height:none;object-fit:contain}
+#player:fullscreen #number{position:absolute;top:8px;right:8px;margin:0;padding:4px 8px;border-radius:6px;background:#102c3de8;color:#fff;pointer-events:none}
+#player:fullscreen > .toolbar{position:absolute;bottom:max(8px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 16px);justify-content:center;margin:0;padding:5px 8px;border-radius:8px;background:#102c3de8;color:#fff}
+#player:fullscreen #slideExitFull{display:inline-block}
+#player:fullscreen > details,#player:fullscreen #thumbs{display:none}
